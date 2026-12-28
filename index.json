@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "donut",
+      "name": "Donut setup",
+      "desc": "The mods from my DonutSMP instance: more FPS, minimap, schematics and small helpers.",
+      "minecraft": "1.21.11",
+      "modrinth": [
+        {
+          "id": "EsAfCjCV",
+          "name": "AppleSkin"
+        },
+        {
+          "id": "g96Z4WVZ",
+          "name": "BadOptimizations"
+        },
+        {
+          "id": "ONZm0H7Y",
+          "name": "Better Block Entities"
+        },
+        {
+          "id": "9s6osm5g",
+          "name": "Cloth Config API"
+        },
+        {
+          "id": "LQ3K71Q1",
+          "name": "Dynamic FPS"
+        },
+        {
+          "id": "NNAgCjsB",
+          "name": "Entity Culling"
+        },
+        {
+          "id": "P7dR8mSH",
+          "name": "Fabric API"
+        },
+        {
+          "id": "uXXizFIs",
+          "name": "FerriteCore"
+        },
+        {
+          "id": "5ZwdcRci",
+          "name": "ImmediatelyFast"
+        },
+        {
+          "id": "YL57xq9U",
+          "name": "Iris Shaders"
+        },
+        {
+          "id": "bEpr0Arc",
+          "name": "Litematica"
+        },
+        {
+          "id": "gvQqBUqZ",
+          "name": "Lithium"
+        },
+        {
+          "id": "GcWjdA9I",
+          "name": "MaLiLib"
+        },
+        {
+          "id": "UMxybHE8",
+          "name": "MiniHUD"
+        },
+        {
+          "id": "mOgUt4GM",
+          "name": "Mod Menu"
+        },
+        {
+          "id": "51shyZVL",
+          "name": "More Culling"
+        },
+        {
+          "id": "aC3cM3Vq",
+          "name": "Mouse Tweaks"
+        },
+        {
+          "id": "Bh37bMuy",
+          "name": "Reese's Sodium Options"
+        },
+        {
+          "id": "2M01OLQq",
+          "name": "Shulker Box Tooltip"
+        },
+        {
+          "id": "AANobbMI",
+          "name": "Sodium"
+        },
+        {
+          "id": "PtjYWJkn",
+          "name": "Sodium Extra"
+        },
+        {
+          "id": "eXts2L7r",
+          "name": "Text Placeholder API"
+        },
+        {
+          "id": "1u6JkXh5",
+          "name": "WorldEdit"
+        },
+        {
+          "id": "1bokaNcj",
+          "name": "Xaero's Minimap"
+        },
+        {
+          "id": "NcUtCpym",
+          "name": "Xaero's World Map"
+        }
+      ]
+    },
+    {
+      "id": "6b6t",
+      "name": "6b6t setup",
+      "desc": "Everything I use on 6b6t that is on Modrinth.",
+      "minecraft": "26.3",
+      "modrinth": [
+        {
+          "id": "EsAfCjCV",
+          "name": "AppleSkin"
+        },
+        {
+          "id": "9s6osm5g",
+          "name": "Cloth Config API"
+        },
+        {
+          "id": "LQ3K71Q1",
+          "name": "Dynamic FPS"
+        },
+        {
+          "id": "NNAgCjsB",
+          "name": "Entity Culling"
+        },
+        {
+          "id": "P7dR8mSH",
+          "name": "Fabric API"
+        },
+        {
+          "id": "uXXizFIs",
+          "name": "FerriteCore"
+        },
+        {
+          "id": "5ZwdcRci",
+          "name": "ImmediatelyFast"
+        },
+        {
+          "id": "YL57xq9U",
+          "name": "Iris Shaders"
+        },
+        {
+          "id": "bEpr0Arc",
+          "name": "Litematica"
+        },
+        {
+          "id": "gvQqBUqZ",
+          "name": "Lithium"
+        },
+        {
+          "id": "GcWjdA9I",
+          "name": "MaLiLib"
+        },
+        {
+          "id": "mOgUt4GM",
+          "name": "Mod Menu"
+        },
+        {
+          "id": "aC3cM3Vq",
+          "name": "Mouse Tweaks"
+        },
+        {
+          "id": "qQyHxfxd",
+          "name": "No Chat Reports"
+        },
+        {
+          "id": "Bh37bMuy",
+          "name": "Reese's Sodium Options"
+        },
+        {
+          "id": "2M01OLQq",
+          "name": "Shulker Box Tooltip"
+        },
+        {
+          "id": "AANobbMI",
+          "name": "Sodium"
+        },
+        {
+          "id": "PtjYWJkn",
+          "name": "Sodium Extra"
+        },
+        {
+          "id": "eXts2L7r",
+          "name": "Text Placeholder API"
+        },
+        {
+          "id": "1bokaNcj",
+          "name": "Xaero's Minimap"
+        },
+        {
+          "id": "NcUtCpym",
+          "name": "Xaero's World Map"
+        }
+      ]
+    }
+  ]
+}
